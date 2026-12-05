@@ -29,7 +29,7 @@
           <Item>
             <Niche>Culture</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
-            <BarkPool>83358</BarkPool> <!-- <GUID>83358</GUID> -->
+            <BarkPool>83358</BarkPool>
             <Rarity>Legendary</Rarity>
           </Item>
           <Locked>

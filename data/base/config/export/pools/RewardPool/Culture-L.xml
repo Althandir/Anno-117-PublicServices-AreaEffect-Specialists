@@ -1,12 +1,12 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Culture Legendary -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Culture Legendary -->
+  <Group>
     <ModOp Type="add" GUID="121893,79670" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000148</ItemLink>
-    </Item> 
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

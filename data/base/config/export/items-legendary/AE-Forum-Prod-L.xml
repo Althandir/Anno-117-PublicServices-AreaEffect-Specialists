@@ -1,5 +1,5 @@
 <ModOps>
-  <!-- Item Definition GUID:1600000216 - 1600000219 + 1600000288 - 1600000290 | LineID:1600000216 - 1600000218 -->
+  <!-- Item Definition GUID:1600000216 - 1600000219 + 1600000288 - 1600000290 + 1600001236 - 1600001238 | LineID:1600000216 - 1600000218 -->
   <Group>
     <ModOp Type="addNextSibling" GUID="106410">
       <Asset>
@@ -29,7 +29,7 @@
           <Item>
             <Niche>Economy</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
-            <BarkPool>83347</BarkPool> <!-- <GUID>83347</GUID> -->
+            <BarkPool>83347</BarkPool> 
             <Rarity>Legendary</Rarity>
           </Item>
           <Locked>
