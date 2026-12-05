@@ -55,6 +55,7 @@
     <Include File="items-legendary/AE-Theater-Happy-L.xml" />
     <Include File="items-legendary/AE-Forum-Prod-L.xml"/>
     <Include File="items-legendary/AE-Observ-Prod-L.xml"/>
+    <Include File="items-legendary/Temple-Guard-L.xml"/>
 </Group>
 
 <!-- Add to Pools -->
@@ -79,6 +80,7 @@
 
 <Include File="pools/RewardPool/Religion-C.xml" />
 <Include File="pools/RewardPool/Religion-E.xml" />
+<Include File="pools/RewardPool/Religion-L.xml" />
 <Include File="pools/RewardPool/Religion-R.xml" />
 
 <Include File="pools/RewardPool/Research-E.xml" />

@@ -5,7 +5,7 @@
 ### 
   -->
   <!-- RewardPool Common -->
-  <ModOp Type="add" GUID="83460,83464,83468" Path="/Values/RewardPool/ItemsPool">
+  <ModOp Type="add" GUID="83460,83464,83468,83452" Path="/Values/RewardPool/ItemsPool">
     <Item>
       <ItemLink>1600000005</ItemLink>
     </Item>
@@ -18,7 +18,7 @@
 
   </ModOp>
   <!-- RewardPool Rare -->
-  <ModOp Type="add" GUID="83461,83465,83469" Path="/Values/RewardPool/ItemsPool">
+  <ModOp Type="add" GUID="83461,83465,83469,83453" Path="/Values/RewardPool/ItemsPool">
     <Item>
       <ItemLink>1600000162</ItemLink>
     </Item>
@@ -40,7 +40,7 @@
   </ModOp>
 
   <!-- RewardPool Epic Traders -->
-  <ModOp Type="add" GUID="83462,83466,83470" Path="/Values/RewardPool/ItemsPool">
+  <ModOp Type="add" GUID="83462,83466,83470,83454" Path="/Values/RewardPool/ItemsPool">
     <Item>
       <ItemLink>1600000056</ItemLink>
     </Item>
@@ -80,23 +80,15 @@
   </ModOp>
 
   <!-- RewardPool Legendary Traders -->
-  <ModOp Type="add" GUID="83463,83467,83471" Path="/Values/RewardPool/ItemsPool">
+  <ModOp Type="add" GUID="83463,83467,83471,83455" Path="/Values/RewardPool/ItemsPool">
     <Item>
       <ItemLink>1600000148</ItemLink>
     </Item>
     <Item>
       <ItemLink>1600000216</ItemLink>
     </Item>
+    <Item>
+      <ItemLink>1600001265</ItemLink>
+    </Item>
   </ModOp>
 </ModOps>
-
-
-
-
-
-
-
-
-
-
-

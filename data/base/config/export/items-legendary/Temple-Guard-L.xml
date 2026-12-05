@@ -1,0 +1,220 @@
+<ModOps>
+  <!-- Item Definition GUID:1600001265 - 1600001266 + 1600001267  | LineID:1600001265 - 1600001266 + 1600001267 -->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="106410">
+      <Asset>
+        <Template>ItemWithBoost</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001265</GUID>
+            <Name>Specialist Temple-Guard-L</Name>
+            <IconFilename>data/base/graphics/icons/PublicServices-Pack/Temple-Guard-L.png</IconFilename>
+            <InfoDescription>1600001266</InfoDescription>
+          </Standard>
+          <Effect>
+            <EffectScope>Area</EffectScope> <!-- TODO: WORKAROUND Buff Targets as of 3.0.1 Temple does not give Attributes! -->
+            <SourceCategory>Item</SourceCategory>
+            <Buffs>
+              <Item>
+                <GUID>1600001266</GUID>
+              </Item>
+            </Buffs>
+            <!-- TODO: WORKAROUND Buff Targets as of 3.0.1 Temple does not give Attributes! 
+            <Targets> 
+              <Item>
+                <GUID>140886</GUID>
+              </Item>
+            </Targets> -->
+            <HideInGovernorsBar>1</HideInGovernorsBar>
+          </Effect>
+          <Item>
+            <Niche>Religion</Niche>
+            <TradePrice><ModValue Insert="$TradePrice_Legendary"/></TradePrice>
+            <BarkPool>0</BarkPool>
+            <Rarity>Legendary</Rarity>
+          </Item>
+          <Locked>
+            <DefaultLockedState>0</DefaultLockedState>
+          </Locked>
+          <Text>
+            <OasisId>1600001265</OasisId>
+          </Text>
+
+          <ItemWithBoost>
+            <BoostCondition>
+              <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+              <Values>
+                <PreConditionList>
+                  <Condition>
+                    <Template>ConditionNeedAttributeCounter</Template>
+                    <Values>
+                      <Condition/>
+                      <ConditionNeedAttributeCounter>
+                        <NeedAttributeType>Population</NeedAttributeType>
+                        <ComparisonOpType>LessThan</ComparisonOpType>
+                        <NeedAttributeAmount>1000</NeedAttributeAmount>
+                      </ConditionNeedAttributeCounter>
+                      <ConditionLocationFilter>
+                        <LocationFilter>
+                          <IsBaseAutoCreateAsset>1</IsBaseAutoCreateAsset>
+                          <Values>
+                            <LocationFilter>
+                              <ObjectLocations>
+                                <ObjectFilter>
+                                  <Template>ObjectFilter</Template>
+                                  <Values>
+                                    <ObjectFilter>
+                                      <UseContextObjects>1</UseContextObjects>
+                                    </ObjectFilter>
+                                  </Values>
+                                </ObjectFilter>
+                              </ObjectLocations>
+                            </LocationFilter>
+                          </Values>
+                        </LocationFilter>
+                      </ConditionLocationFilter>
+                    </Values>
+                  </Condition>
+                </PreConditionList>
+              </Values>
+            </BoostCondition>
+            <BoostBuffs>
+              <Item>
+                <GUID>1600001267</GUID>
+              </Item>
+            </BoostBuffs>
+            <BoostHint>1600001267</BoostHint>
+          </ItemWithBoost>
+
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+  <!-- Buff Definitions-->
+  <!-- REAL DEFINITION WHEN WORKAROUND IS NO LONGER REQUIRED! 
+  <Group>
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001266</GUID>
+            <Name>Specialist Temple-Guard-L BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/PublicServices-Pack/Temple-Guard-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001265</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Belief>
+                <AmountOrPercent>
+                  <Value>1500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Belief>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>BuildingBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001267</GUID>
+            <Name>Specialist Temple-Guard-L Boosted BuildingBuff</Name>
+            <IconFilename>data/base/graphics/icons/PublicServices-Pack/Temple-Guard-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001265</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+          </Buff>
+          <BuildingUpgrade>
+            <AdditionalAttributes>
+              <Belief>
+                <AmountOrPercent>
+                  <Value>4500</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Belief>
+            </AdditionalAttributes>
+          </BuildingUpgrade>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+  -->
+  <!-- TODO: WORKAROUND DENFITION: Remove when Isse is Fixed! -->
+  <!-- Buff Definitions-->
+  <Group>
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>AreaBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001266</GUID>
+            <Name>Specialist Temple-Guard-L WORKAROUND AreaBuff</Name>
+            <IconFilename>data/base/graphics/icons/PublicServices-Pack/Temple-Guard-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001265</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+            <IsStackable>0</IsStackable>
+          </Buff>
+          <AreaNeedAttributeBuff>
+            <BonusAttributes>
+              <Belief>
+                <ValueOrPercent>
+                  <Value>1500</Value>
+                  <Percental>0</Percental>
+                </ValueOrPercent>
+              </Belief>
+            </BonusAttributes>
+          </AreaNeedAttributeBuff>
+        </Values>
+      </Asset>
+    </ModOp>
+
+    <ModOp Type="addNextSibling" GUID="80193">
+      <Asset>
+        <Template>AreaBuff</Template>
+        <Values>
+          <Standard>
+            <GUID>1600001267</GUID>
+            <Name>Specialist Temple-Guard-L WORKAROUND Boosted AreaBuff</Name>
+            <IconFilename>data/base/graphics/icons/PublicServices-Pack/Temple-Guard-L.png</IconFilename>
+          </Standard>
+          <Text>
+            <OasisId>1600001265</OasisId>
+          </Text>
+          <Buff>
+            <SourceCategory>Item</SourceCategory>
+            <IsStackable>0</IsStackable>
+          </Buff>
+          <AreaNeedAttributeBuff>
+            <BonusAttributes>
+              <Belief>
+                <ValueOrPercent>
+                  <Value>4500</Value>
+                  <Percental>0</Percental>
+                </ValueOrPercent>
+              </Belief>
+            </BonusAttributes>
+          </AreaNeedAttributeBuff>
+        </Values>
+      </Asset>
+    </ModOp>
+  </Group>
+
+</ModOps>
