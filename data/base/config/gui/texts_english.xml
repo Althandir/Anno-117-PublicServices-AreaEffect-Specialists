@@ -457,12 +457,12 @@
     <!-- Title -->
     <Text>
       <Text>[Placeholder], Bartender of the Happy Hour</Text>
-      <LineId>1600001265</LineId>
+      <LineId>1600001268</LineId>
     </Text>
     <!-- Description -->
     <Text>
       <Text>"When Happy Hour is? Always! Take your drink!" &#xD;(Altdolphin-PublicServices-Pack)</Text>
-      <LineId>1600001266</LineId>
+      <LineId>1600001269</LineId>
     </Text>
 
   </ModOp>
