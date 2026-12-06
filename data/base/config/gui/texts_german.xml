@@ -5,7 +5,7 @@
         <!-- Title -->
         <Text>
             <Text>Unerwünschter Barde</Text>
-            <LineId>1600000005</LineId> <!-- <GUID>1600000005</GUID> -->
+            <LineId>1600000005</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -17,7 +17,7 @@
         <!-- Title -->
         <Text>
             <Text>Keltischer Grabhüter</Text>
-            <LineId>1600000009</LineId> <!-- <GUID>1600000009</GUID> -->
+            <LineId>1600000009</LineId>
         </Text>
         <!-- Description -->
         <Text>
@@ -30,7 +30,7 @@
         <!-- Title -->
         <Text>
             <Text>Religöse Händlerin</Text>
-            <LineId>1600000013</LineId> <!-- <GUID>1600000013</GUID> -->
+            <LineId>1600000013</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -43,7 +43,7 @@
         <!-- Title -->
         <Text>
             <Text>Verarmte Priesterin</Text>
-            <LineId>1600000017</LineId> <!-- <GUID>1600000017</GUID> -->
+            <LineId>1600000017</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -56,7 +56,7 @@
         <!-- Title -->
         <Text>
             <Text>Kneipenwächter</Text>
-            <LineId>1600000021</LineId> <!-- <GUID>1600000021</GUID> -->
+            <LineId>1600000021</LineId>
         </Text>
         <!-- Description -->
         <Text>
@@ -69,7 +69,7 @@
         <!-- Title -->
         <Text>
             <Text>Vidumaros, Keltischer Traditionalist</Text>
-            <LineId>1600000048</LineId> <!-- <GUID>1600000048</GUID> -->
+            <LineId>1600000048</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -82,7 +82,7 @@
         <!-- Title -->
         <Text>
             <Text>Probus, Ehrlicher Glücksspieler</Text>
-            <LineId>1600000056</LineId> <!-- <GUID>1600000056</GUID> -->
+            <LineId>1600000056</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -95,7 +95,7 @@
         <!-- Title -->
         <Text>
             <Text>Julia Archivola, die lebende Bibliothēcaria</Text>
-            <LineId>1600000060</LineId> <!-- <GUID>1600000060</GUID> -->
+            <LineId>1600000060</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -103,12 +103,12 @@
             <LineId>1600000061</LineId> 
         </Text>
 
-    <!-- Specialist AreaEffect-LibraryPopulationHealth-E -->
+    <!-- Specialist AE-Lib-Pop-R -->
 
         <!-- Title -->
         <Text>
             <Text>Varius Flexus, Humanbiologe</Text>
-            <LineId>1600000064</LineId> <!-- <GUID>1600000064</GUID> -->
+            <LineId>1600000064</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -121,7 +121,7 @@
         <!-- Title -->
         <Text>
             <Text>Priesterin des Mars</Text>
-            <LineId>1600000068</LineId> <!-- <GUID>1600000068</GUID> -->
+            <LineId>1600000068</LineId> 
         </Text>
         <!-- Description -->
         <Text>
@@ -134,7 +134,7 @@
         <!-- Title -->
         <Text>
             <Text>Priesterin der Ceres</Text>
-            <LineId>1600000072</LineId> <!-- <GUID>1600000072</GUID> -->
+            <LineId>1600000072</LineId> 
         </Text>
         <!-- Description -->
         <Text>

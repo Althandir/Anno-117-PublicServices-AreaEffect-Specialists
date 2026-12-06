@@ -34,6 +34,7 @@
     <Include File="items-epic/AE-Firepit-E.xml" />
     <Include File="items-epic/AE-Market-Exo-E.xml" />
     <Include File="items-epic/AE-Bath-Sauna-E.xml" />
+    <Include File="items-epic/AE-Drinking-E.xml" />
 
     <Include File="items-epic/AE-CTHall-Story-E.xml" />
     <Include File="items-epic/AE-WonderT3-Counter-E.xml" />

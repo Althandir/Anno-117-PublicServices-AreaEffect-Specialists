@@ -103,7 +103,7 @@
       <LineId>1600000061</LineId>
     </Text>
 
-    <!-- Specialist AreaEffect-LibraryPopulationHealth-E -->
+    <!-- Specialist AE-Lib-Pop-R -->
 
     <!-- Title -->
     <Text>
@@ -432,7 +432,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>"This is fine." &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001262</LineId>
     </Text>
 
@@ -444,13 +444,26 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Watching the stairs with keen eyes and a spear in their hand - only to be blinded by the sun.&#xD;&#xD;WORKAROUND for Bug: Temple doesn't give any attributes.Planned Effect: Temple gives Belief. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Watching the stairs with keen eyes and a spear in their hand - only to be blinded by the sun.&#xD;&#xD;WORKAROUND Buff for Bug: Temple doesn't give any attributes itself. Planned Effect: Temple gives Belief directly. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001266</LineId>
     </Text>
     <!-- Boosted Description -->
     <Text>
       <Text>Enjoys the solitude.&#xD;(Less than 1000 Population on Island)</Text>
-      <LineId>1600001241</LineId>
+      <LineId>1600001267</LineId>
     </Text>
+
+    <!-- Specialist AE-Drinking-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Bartender of the Happy Hour</Text>
+      <LineId>1600001265</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"When Happy Hour is? Always! Take your drink!" &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001266</LineId>
+    </Text>
+
   </ModOp>
 </ModOps>
