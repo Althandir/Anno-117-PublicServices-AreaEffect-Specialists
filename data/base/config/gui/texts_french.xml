@@ -1,375 +1,469 @@
 <ModOps>
-    <ModOp Add="/TextExport/Texts">
+  <ModOp Add="/TextExport/Texts">
     <!-- Specialist AE-Bard-Belief-C -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Unwanted Bard</Text>
-            <LineId>1600000005</LineId> <!-- <GUID>1600000005</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"Here's to a little serenade"... "NOoooo! By Cernunnos stop him!"&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000006</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Unwanted Bard</Text>
+      <LineId>1600000005</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Here's to a little serenade"... "NOoooo! By Cernunnos stop him!"&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000006</LineId>
+    </Text>
 
     <!-- Specialist AE-CBarrow-Gardener-R -->
-        <!-- Title -->
-        <Text>
-            <Text>Celtic Grave Keeper</Text>
-            <LineId>1600000009</LineId> <!-- <GUID>1600000009</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Preserves the ancient burial mounds.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000010</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Celtic Grave Keeper</Text>
+      <LineId>1600000009</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Preserves the ancient burial mounds.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000010</LineId>
+    </Text>
 
     <!-- Specialist AE-Market-Belief-C -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Religious Merchant</Text>
-            <LineId>1600000013</LineId> <!-- <GUID>1600000013</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Offers a variety of different religious items for any deity.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000014</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Religious Merchant</Text>
+      <LineId>1600000013</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Offers a variety of different religious items for any deity.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000014</LineId>
+    </Text>
 
     <!-- Specialist AE-PSReligionT2-R -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Impoverished Priestess</Text>
-            <LineId>1600000017</LineId> <!-- <GUID>1600000017</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Demonstrates to believers how to thrive without material resources.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000018</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Impoverished Priestess</Text>
+      <LineId>1600000017</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Demonstrates to believers how to thrive without material resources.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000018</LineId>
+    </Text>
 
     <!-- Specialist AE-PSRegioT1-Money-C -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Tavern Guard</Text>
-            <LineId>1600000021</LineId> <!-- <GUID>1600000021</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Makes sure every denarii is payed.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000022</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Tavern Guard</Text>
+      <LineId>1600000021</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Makes sure every denarii is payed.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000022</LineId>
+    </Text>
 
     <!-- Specialist AE-CTHall-Story-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Vidumaros, Celtic Traditionalist</Text>
-            <LineId>1600000048</LineId> <!-- <GUID>1600000048</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Keeps celtic tradition alive through tellings of former generations.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000049</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Vidumaros, Celtic Traditionalist</Text>
+      <LineId>1600000048</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Keeps celtic tradition alive through tellings of former generations.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000049</LineId>
+    </Text>
 
     <!-- Specialist AE-Gamble-Legal-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Probus, Honest Gambler</Text>
-            <LineId>1600000056</LineId> <!-- <GUID>1600000056</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Checks every dice with a keen eye, so only fate decides your chances.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000057</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Probus, Honest Gambler</Text>
+      <LineId>1600000056</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Checks every dice with a keen eye, so only fate decides your chances.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000057</LineId>
+    </Text>
 
     <!-- Specialist AE-Lib-Know-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Julia Archivola, the Living Bibliothēcaria</Text>
-            <LineId>1600000060</LineId> <!-- <GUID>1600000060</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Expands the library up to the ceiling with knowledge from distant lands. Let's hope there's no fire nearby.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000061</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Julia Archivola, the Living Bibliothēcaria</Text>
+      <LineId>1600000060</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Expands the library up to the ceiling with knowledge from distant lands. Let's hope there's no fire nearby.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000061</LineId>
+    </Text>
 
     <!-- Specialist AE-Lib-Pop-R -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Varius Flexus, Human Biologist</Text>
-            <LineId>1600000064</LineId> <!-- <GUID>1600000064</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Traveled to many coasts to observe and study all different types of human bodies. One of the first writers of scrolls on the flexibilty of human anatomy.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000065</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Varius Flexus, Human Biologist</Text>
+      <LineId>1600000064</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Traveled to many coasts to observe and study all different types of human bodies. One of the first writers of scrolls on the flexibilty of human anatomy.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000065</LineId>
+    </Text>
 
     <!-- Specialist AE-TempleMars-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Priestess of Mars</Text>
-            <LineId>1600000068</LineId> <!-- <GUID>1600000068</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Highly devoted and preaches the roman virtues of the deity Mars.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000069</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Priestess of Mars</Text>
+      <LineId>1600000068</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Highly devoted and preaches the roman virtues of the deity Mars.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000069</LineId>
+    </Text>
 
     <!-- Specialist AE-TempleCeres-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Priestess of Ceres</Text>
-            <LineId>1600000072</LineId> <!-- <GUID>1600000072</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Highly devoted and preaches the roman virtues of the deity Ceres.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000073</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Priestess of Ceres</Text>
+      <LineId>1600000072</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Highly devoted and preaches the roman virtues of the deity Ceres.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000073</LineId>
+    </Text>
 
     <!-- Specialist AE-TempleCernunnos-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Elder Druid of Cernunnos</Text>
-            <LineId>1600000076</LineId> <!-- <GUID>1600000076</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Knows the old celtic virtues of the deity Cernunnos.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000077</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Elder Druid of Cernunnos</Text>
+      <LineId>1600000076</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Knows the old celtic virtues of the deity Cernunnos.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000077</LineId>
+    </Text>
 
     <!-- Specialist AE-TempleEpona-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Elder Druid of Epona</Text>
-            <LineId>1600000080</LineId> <!-- <GUID>1600000080</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Knows the old celtic virtues of the deity Epona.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000081</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Elder Druid of Epona</Text>
+      <LineId>1600000080</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Knows the old celtic virtues of the deity Epona.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000081</LineId>
+    </Text>
 
     <!-- Specialist AE-TempleMercury-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Priestess of Mercury</Text>
-            <LineId>1600000084</LineId> <!-- <GUID>1600000084</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Highly devoted and preaches the roman virtues of the deity Mercury.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000085</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Priestess of Mercury</Text>
+      <LineId>1600000084</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Highly devoted and preaches the roman virtues of the deity Mercury.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000085</LineId>
+    </Text>
 
     <!-- Specialist AE-TempleMinerva-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Priestess of Minerva</Text>
-            <LineId>1600000088</LineId> <!-- <GUID>1600000088</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Highly devoted and preaches the roman virtues of the deity Minerva.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000089</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Priestess of Minerva</Text>
+      <LineId>1600000088</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Highly devoted and preaches the roman virtues of the deity Minerva.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000089</LineId>
+    </Text>
 
     <!-- Specialist AE-TempleNeptune-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Priestess of Neptune</Text>
-            <LineId>1600000092</LineId> <!-- <GUID>1600000092</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Highly devoted and preaches the roman virtues of the deity Neptune.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000093</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Priestess of Neptune</Text>
+      <LineId>1600000092</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Highly devoted and preaches the roman virtues of the deity Neptune.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000093</LineId>
+    </Text>
 
     <!-- Specialist AE-Theater-Hag-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Ethelia, Hag Actress</Text>
-            <LineId>1600000096</LineId> <!-- <GUID>1600000096</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Plays the role of a ugly hag, who loves to collect in other peoples eyeballs. Always open for a deal. In her favor of course.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000097</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Ethelia, Hag Actress</Text>
+      <LineId>1600000096</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Plays the role of a ugly hag, who loves to collect in other peoples eyeballs. Always open for a deal. In her favor of course.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000097</LineId>
+    </Text>
 
     <!-- Specialist AE-Theater-Happy-L -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Marcia Favor, the Beloved Crowdfavorite</Text>
-            <LineId>1600000148</LineId> <!-- <GUID>1600000148</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>“What an exquisite performance!” “What an amazing talent!” “When I grow up, I want to be just like her!”&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000149</LineId> 
-        </Text>
-        <!-- Boosted Description -->
-        <Text>
-            <Text>"Where is my audience?" (15000 Population on Island)</Text>
-            <LineId>1600000150</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Marcia Favor, the Beloved Crowdfavorite</Text>
+      <LineId>1600000148</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>“What an exquisite performance!” “What an amazing talent!” “When I grow up, I want to be just like her!”&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000149</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>"Where is my audience?" (15000 Population on Island)</Text>
+      <LineId>1600000150</LineId>
+    </Text>
 
     <!-- Specialist AE-Bath-Master-R -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Angry Bath Attendent</Text>
-            <LineId>1600000162</LineId> <!-- <GUID>1600000162</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"By Neptune, don't jump off the edge into the bath!"&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000163</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Angry Bath Attendent</Text>
+      <LineId>1600000162</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"By Neptune, don't jump off the edge into the bath!"&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000163</LineId>
+    </Text>
 
     <!-- Specialist AE-CSGrove-Ritual-R -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Pagan Ritualist</Text>
-            <LineId>1600000166</LineId> <!-- <GUID>1600000166</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Executes celtic pagan rituals to the Romans' detriment.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000167</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Pagan Ritualist</Text>
+      <LineId>1600000166</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Executes celtic pagan rituals to the Romans' detriment.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000167</LineId>
+    </Text>
 
     <!-- Specialist AE-Gamble-R -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Gambling Debt Collector</Text>
-            <LineId>1600000174</LineId> <!-- <GUID>1600000174</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Allows high-risk bets just as an excuse to visit your home. Or better said his new home.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000175</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Gambling Debt Collector</Text>
+      <LineId>1600000174</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Allows high-risk bets just as an excuse to visit your home. Or better said his new home.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000175</LineId>
+    </Text>
 
     <!-- Specialist AE-Gramma-R -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Motivated Teacher</Text>
-            <LineId>1600000178</LineId> <!-- <GUID>1600000178</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Investing into the future results in investing into Knowledge.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000179</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Motivated Teacher</Text>
+      <LineId>1600000178</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Investing into the future results in investing into Knowledge.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000179</LineId>
+    </Text>
 
     <!-- Specialist AE-Theater-Joker-R -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Mischievous Actor</Text>
-            <LineId>1600000186</LineId> <!-- <GUID>1600000186</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Brings nearly everyone to a good laught, except the nobility.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000187</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Mischievous Actor</Text>
+      <LineId>1600000186</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Brings nearly everyone to a good laught, except the nobility.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000187</LineId>
+    </Text>
 
     <!-- Specialist AE-Forum-Prod-L -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Cornelia Regula Rectrix, Strict Economist</Text>
-            <LineId>1600000216</LineId> <!-- <GUID>1600000216</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Triggers the heart of roman Craftsmanship and Trade. &#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000217</LineId> 
-        </Text>
-        <!-- Boosted Description -->
-        <Text>
-            <Text>"Nothing can be triggered here without an economical foundation!" (42x Productionbuildings on Island)</Text>
-            <LineId>1600000218</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Cornelia Regula Rectrix, Strict Economist</Text>
+      <LineId>1600000216</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Triggers the heart of roman Craftsmanship and Trade. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000217</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>"Nothing can be triggered here without an economical foundation!" (42x Productionbuildings on Island)</Text>
+      <LineId>1600000218</LineId>
+    </Text>
 
     <!-- Specialist AE-WonderT3-Counter-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Aurelia Ordinata, Census Delegate</Text>
-            <LineId>1600000220</LineId> <!-- <GUID>1600000220</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>"117 Citizens... 1404 Citizens... 1503 Citizens... 1602 Citizens... 1800 Citizens... 2070 Citizens... 2205 Citizens..." &#xD;Hint: In Albion, the temple also counts as a forum.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000221</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Aurelia Ordinata, Census Delegate</Text>
+      <LineId>1600000220</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"117 Citizens... 1404 Citizens... 1503 Citizens... 1602 Citizens... 1800 Citizens... 2070 Citizens... 2205 Citizens..." &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000221</LineId>
+    </Text>
 
     <!-- Specialist AE-Gramma-Prod-E -->
 
-        <!-- Title -->
-        <Text>
-            <Text>Fabia Novella, Experimental Crafter</Text>
-            <LineId>1600000230</LineId> <!-- <GUID>1600000230</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Teaches experimental craftmanship which causes citizens to stop trusting the gods.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000231</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Fabia Novella, Experimental Crafter</Text>
+      <LineId>1600000230</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Teaches a unique form of craftmanship. A so called "Try-And-Error"-Approach.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000231</LineId>
+    </Text>
 
     <!-- Specialist AE-CBarrow-Raider-E -->
-        <!-- Title -->
-        <Text>
-            <Text>Quintus Merula, Raider of the Grove</Text>
-            <LineId>1600000244</LineId> <!-- <GUID>1600000244</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Raiding old celtic barrows can offer many riches. This fellow don't care if he'll anger their gods and the locals.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000245</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Quintus Merula, Raider of the Grove</Text>
+      <LineId>1600000244</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Raiding old celtic barrows can offer many riches. This fellow don't care if he'll anger their gods and the locals.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000245</LineId>
+    </Text>
 
     <!-- Specialist AE-CSGrove-Pop-E -->
-        <!-- Title -->
-        <Text>
-            <Text>Nemetona Damona, Fertility Rites Druid</Text>
-            <LineId>1600000234</LineId> <!-- <GUID>1600000234</GUID> -->
-        </Text>
-        <!-- Description -->
-        <Text>
-            <Text>Her divine mission is to ensure that children are successfully brought into this turbulent and harsh world.&#xD;(Altdolphin-PublicServices-Pack)</Text>
-            <LineId>1600000235</LineId> 
-        </Text>
+    <!-- Title -->
+    <Text>
+      <Text>Nemetona Damona, Fertility Rites Druid</Text>
+      <LineId>1600000234</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Her divine mission is to ensure that children are successfully brought into this turbulent and harsh world.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600000235</LineId>
+    </Text>
 
-    </ModOp>
+    <!-- Specialist AE-Observ-Prod-L -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Stargazer of the Nile</Text>
+      <LineId>1600001239</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001240</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>[Placeholder]&#xD;(Flood Season is active in Aegyptus | Boosted Productivity only for Produktions affected by Seasons)</Text>
+      <LineId>1600001241</LineId>
+    </Text>
+
+    <!-- Specialist AE-Firepit-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], AE-Firepit-E</Text>
+      <LineId>1600001249</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001250</LineId>
+    </Text>
+
+    <!-- Specialist AE-Apo-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], AE-Apo-E</Text>
+      <LineId>1600001253</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001254</LineId>
+    </Text>
+
+    <!-- Specialist AE-Market-Exo-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Trader of Exotic Wares</Text>
+      <LineId>1600001257</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001258</LineId>
+    </Text>
+
+    <!-- Specialist AE-Bath-Sauna-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Heater of the Bath</Text>
+      <LineId>1600001261</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"This is fine." &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001262</LineId>
+    </Text>
+
+    <!-- Specialist Temple-Guard-L -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Temple Guardian</Text>
+      <LineId>1600001265</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Watching the stairs with keen eyes and a spear in their hand - only to be blinded by the sun.&#xD;&#xD;WORKAROUND Buff for Bug: Temple doesn't give any attributes itself. Planned Effect: Temple gives Belief directly. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001266</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>Enjoys the solitude.&#xD;(Less than 1000 Population on Island)</Text>
+      <LineId>1600001267</LineId>
+    </Text>
+
+    <!-- Specialist AE-Drinking-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Bartender of the Happy Hour</Text>
+      <LineId>1600001268</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"When Happy Hour is? Always! Take your drink!" &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001269</LineId>
+    </Text>
+
+  </ModOp>
 </ModOps>
