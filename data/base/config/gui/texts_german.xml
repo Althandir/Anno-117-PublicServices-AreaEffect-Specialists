@@ -342,8 +342,102 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Ihre göttliche Aufgabe besteht darin, dazu beizutragen, dass Kinder erfolgreich in diese stürmische und raue Welt hineingeboren werden.&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Ihre göttliche Aufgabe besteht darin, Frauen zu schützen die ihre Kinder in diese stürmische und raue Welt gebären.&#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600000235</LineId>
+    </Text>
+
+    <!-- Specialist AE-Observ-Prod-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Selene Nephthys, Sternenguckerin am Nil</Text>
+      <LineId>1600001239</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Beobachtet die Sterne mit der gleichen Kontinuität wie der Nil das Land nährt. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001240</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>"Möge Luna mich leiten."&#xD;(Flood Season is active in Aegyptus | Boosted Productivity only for Produktions affected by Seasons)</Text>
+      <LineId>1600001241</LineId>
+    </Text>
+
+    <!-- Specialist AE-Firepit-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Lusus Umbra, Religöser Geschichtenerzähler</Text>
+      <LineId>1600001249</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Nutzt die Schatten der Feuerstelle um seinen Geschichten eine gewisse Dramatik hinzuzufügen. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001250</LineId>
+    </Text>
+
+    <!-- Specialist AE-Apo-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Aulus Hortulanus, Exklusiver Gärtner</Text>
+      <LineId>1600001253</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Diese Schönheit ist nur für die Feinsten unter uns." &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001254</LineId>
+    </Text>
+
+    <!-- Specialist AE-Market-Exo-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Magnus Exodia, Händer von Exotischen Waren</Text>
+      <LineId>1600001257</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Ich werde dir alles anbieten wovon dü nur träumen kannst!"&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001258</LineId>
+    </Text>
+
+    <!-- Specialist AE-Bath-Sauna-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Heizer des Bades</Text>
+      <LineId>1600001261</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Das ist gut so." &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001262</LineId>
+    </Text>
+
+    <!-- Specialist Temple-Guard-L -->
+    <!-- Title -->
+    <Text>
+      <Text>Dritte Schwester, Heilige Tempel Wächterin</Text>
+      <LineId>1600001265</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Bewacht die Stufen mit ihren Schwestern. Jede von ihnen bewaffnet mit einem Speer - Nur um dann von der Sonne geblendet zu werden.&#xD;&#xD;WORKAROUND Buff for Bug: Temple doesn't give any attributes itself. Planned Effect: Temple gives Belief directly. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001266</LineId>
+    </Text>
+    <!-- Boosted Description -->
+    <Text>
+      <Text>Einsamkeit&#xD;(Less than 1000 Population on Island)</Text>
+      <LineId>1600001267</LineId>
+    </Text>
+
+    <!-- Specialist AE-Drinking-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Maxima Drinka, Wirtin der Happy Hour</Text>
+      <LineId>1600001268</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Wann Happy Hour ist? Immer! Nehmt euren Drink!" &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001269</LineId>
     </Text>
 
   </ModOp>

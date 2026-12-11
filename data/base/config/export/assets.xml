@@ -37,18 +37,25 @@
     <Include File="items-epic/AE-Drinking-E.xml" />
 
     <Include File="items-epic/AE-CTHall-Story-E.xml" />
-    <Include File="items-epic/AE-WonderT3-Counter-E.xml" />
+
     <Include File="items-epic/AE-Gamble-Legal-E.xml" />
     <Include File="items-epic/AE-Gramma-Prod-E.xml" />
     <Include File="items-epic/AE-Lib-Know-E.xml" />
-    <Include File="items-epic/AE-TempleMars-E.xml" />
+
     <Include File="items-epic/AE-TempleCeres-E.xml" />
     <Include File="items-epic/AE-TempleCernunnos-E.xml" />
     <Include File="items-epic/AE-TempleEpona-E.xml" />
+    <Include File="items-epic/AE-TempleMars-E.xml" />
     <Include File="items-epic/AE-TempleMercury-E.xml" />
     <Include File="items-epic/AE-TempleMinerva-E.xml" />  
     <Include File="items-epic/AE-TempleNeptune-E.xml" />
+    <Include File="items-epic/AE-TempleSobek-E.xml" />  
+    <Include File="items-epic/AE-TempleThoth-E.xml" />
+    <Include File="items-epic/AE-TempleIsis-E.xml" />
+
     <Include File="items-epic/AE-Theater-Hag-E.xml" />
+
+    <Include File="items-epic/AE-WonderT3-Counter-E.xml" />
 </Group>
 
 <!-- Legendary Specialists -->

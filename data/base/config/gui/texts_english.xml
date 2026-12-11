@@ -374,60 +374,60 @@
     <!-- Specialist AE-Observ-Prod-L -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Stargazer of the Nile</Text>
+      <Text>Selene Nephthys, Stargazer of the Nile</Text>
       <LineId>1600001239</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Watches the Stars with the same continuity as the Nile nourishes the land. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001240</LineId>
     </Text>
     <!-- Boosted Description -->
     <Text>
-      <Text>[Placeholder]&#xD;(Flood Season is active in Aegyptus | Boosted Productivity only for Produktions affected by Seasons)</Text>
+      <Text>"May Luna guide me."&#xD;(Flood Season is active in Aegyptus | Boosted Productivity only for Produktions affected by Seasons)</Text>
       <LineId>1600001241</LineId>
     </Text>
 
     <!-- Specialist AE-Firepit-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], AE-Firepit-E</Text>
+      <Text>Lusus Umbra, Religious Storyteller</Text>
       <LineId>1600001249</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Uses the shadows of the fire to add some dramatics to the tales.&#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001250</LineId>
     </Text>
 
     <!-- Specialist AE-Apo-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], AE-Apo-E</Text>
+      <Text>Aulus Hortulanus, Exclusive Gardener</Text>
       <LineId>1600001253</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>"This beauty is only for the finest of us." &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001254</LineId>
     </Text>
 
     <!-- Specialist AE-Market-Exo-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Trader of Exotic Wares</Text>
+      <Text>Magnus Exodia, Trader of Exotic Wares</Text>
       <LineId>1600001257</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>[Placeholder]&#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>"I will offer everything you can dream of."&#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001258</LineId>
     </Text>
 
     <!-- Specialist AE-Bath-Sauna-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Heater of the Bath</Text>
+      <Text>Heater of the Bath</Text>
       <LineId>1600001261</LineId>
     </Text>
     <!-- Description -->
@@ -439,24 +439,24 @@
     <!-- Specialist Temple-Guard-L -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Temple Guardian</Text>
+      <Text>Third Sister, Holy Temple Guardian</Text>
       <LineId>1600001265</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Watching the stairs with keen eyes and a spear in their hand - only to be blinded by the sun.&#xD;&#xD;WORKAROUND Buff for Bug: Temple doesn't give any attributes itself. Planned Effect: Temple gives Belief directly. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Watching the stairs together with her sisters. Each of them wearing a spear in their hand - only to be blinded by the sun.&#xD;&#xD;WORKAROUND Buff for Bug: Temple doesn't give any attributes itself. Planned Effect: Temple gives Belief directly. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001266</LineId>
     </Text>
     <!-- Boosted Description -->
     <Text>
-      <Text>Enjoys the solitude.&#xD;(Less than 1000 Population on Island)</Text>
+      <Text>Solitude&#xD;(Less than 1000 Population on Island)</Text>
       <LineId>1600001267</LineId>
     </Text>
 
     <!-- Specialist AE-Drinking-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder], Bartender of the Happy Hour</Text>
+      <Text>Maxima Drinka, Bartender of the Happy Hour</Text>
       <LineId>1600001268</LineId>
     </Text>
     <!-- Description -->
