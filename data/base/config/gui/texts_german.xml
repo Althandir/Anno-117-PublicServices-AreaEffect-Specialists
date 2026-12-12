@@ -359,7 +359,7 @@
     </Text>
     <!-- Boosted Description -->
     <Text>
-      <Text>"Möge Luna mich leiten."&#xD;(Flood Season is active in Aegyptus | Boosted Productivity only for Produktions affected by Seasons)</Text>
+      <Text>"Möge Luna mich leiten."&#xD;(Schwemmzeit ist aktiv in Aegyptus | Erhöhte Produktivität nur aktiv für Gebäude im Schwemmland)</Text>
       <LineId>1600001241</LineId>
     </Text>
 
@@ -419,7 +419,7 @@
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Bewacht die Stufen mit ihren Schwestern. Jede von ihnen bewaffnet mit einem Speer - Nur um dann von der Sonne geblendet zu werden.&#xD;&#xD;WORKAROUND Buff for Bug: Temple doesn't give any attributes itself. Planned Effect: Temple gives Belief directly. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Bewacht die Stufen mit ihren Schwestern. Jede von ihnen bewaffnet mit einem Speer - Nur um dann von der Sonne geblendet zu werden.&#xD;&#xD;Übergangsbuff für Fehler (3.0.1): Tempel gibt keine Attribute mehr direkt. Geplant: Tempel gibt Glauben direkt. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001266</LineId>
     </Text>
     <!-- Boosted Description -->

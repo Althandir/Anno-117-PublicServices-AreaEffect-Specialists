@@ -114,18 +114,18 @@
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Money>
+              <Happiness>
+                <AmountOrPercent>
+                  <Value>1.6</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Happiness>
+              <Health>
                 <AmountOrPercent>
                   <Value>0.8</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Money>
-              <FireSafety>
-                <AmountOrPercent>
-                  <Value>0.8</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </FireSafety>
+              </Health>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>

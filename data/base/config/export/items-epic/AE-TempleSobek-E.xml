@@ -114,12 +114,12 @@
           </Text>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Money>
+              <Belief>
                 <AmountOrPercent>
                   <Value>0.8</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
-              </Money>
+              </Belief>
               <FireSafety>
                 <AmountOrPercent>
                   <Value>0.8</Value>
