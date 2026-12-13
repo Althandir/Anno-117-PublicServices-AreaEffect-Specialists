@@ -105,6 +105,9 @@
       <Item>
         <ItemLink>1600001317</ItemLink>
       </Item>
+      <Item>
+        <ItemLink>1600001350</ItemLink>
+      </Item>
       <!-- Legendary -->
       <Item>
         <ItemLink>1600000148</ItemLink>
@@ -122,4 +125,5 @@
   </Group>
 
 </ModOps>
+
 

@@ -257,7 +257,7 @@
       <LineId>1600000175</LineId>
     </Text>
 
-    <!-- Specialist AE-Gramma-R -->
+    <!-- Specialist AE-Gramma-Know-R -->
     <!-- Title -->
     <Text>
       <Text>Motivierter Lehrer</Text>
@@ -440,5 +440,16 @@
       <LineId>1600001269</LineId>
     </Text>
 
+    <!-- Specialist AE-Gramma-Fire-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Paulla Ignia, Feuer-Preventionista</Text>
+      <LineId>1600001350</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Ihre Lehrstunden sind das definitiv das Gegenteil von Zündend. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001351</LineId>
+    </Text>
   </ModOp>
 </ModOps>

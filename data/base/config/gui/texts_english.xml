@@ -14,6 +14,7 @@
     </Text>
 
     <!-- Specialist AE-CBarrow-Gardener-R -->
+
     <!-- Title -->
     <Text>
       <Text>Celtic Grave Keeper</Text>
@@ -277,7 +278,7 @@
       <LineId>1600000175</LineId>
     </Text>
 
-    <!-- Specialist AE-Gramma-R -->
+    <!-- Specialist AE-Gramma-Know-R -->
 
     <!-- Title -->
     <Text>
@@ -463,7 +464,18 @@
     <Text>
       <Text>"When Happy Hour is? Always! Take your drink!" &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001269</LineId>
-    </Text>
+    </Text> 
 
+    <!-- Specialist AE-Gramma-Fire-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Paulla Ignia, Fire Preventionista</Text>
+      <LineId>1600001350</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>Her lessons are definitely the opposite of igniting. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001351</LineId>
+    </Text>
   </ModOp>
 </ModOps>

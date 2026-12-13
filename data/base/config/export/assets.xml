@@ -19,7 +19,7 @@
     <Include File="items-rare/AE-Bath-Master-R.xml" />
     <Include File="items-rare/AE-CSGrove-Ritual-R.xml" />
     <Include File="items-rare/AE-Gamble-R.xml"/>
-    <Include File="items-rare/AE-Gramma-R.xml"/>    
+    <Include File="items-rare/AE-Gramma-Know-R.xml"/>    
     <Include File="items-rare/AE-Lib-Pop-R.xml" />
     <Include File="items-rare/AE-Theater-Joker-R.xml"/>
     <Include File="items-rare/AE-PSReligionT2-R.xml" />
@@ -40,6 +40,7 @@
 
     <Include File="items-epic/AE-Gamble-Legal-E.xml" />
     <Include File="items-epic/AE-Gramma-Prod-E.xml" />
+    <Include File="items-epic/AE-Gramma-Fire-E.xml" />
     <Include File="items-epic/AE-Lib-Know-E.xml" />
 
     <Include File="items-epic/AE-TempleCeres-E.xml" />
@@ -82,6 +83,8 @@
 <Include File="pools/RewardPool/Finance-C.xml" />
 <Include File="pools/RewardPool/Finance-E.xml" />
 <Include File="pools/RewardPool/Finance-R.xml" />
+
+<Include File="pools/RewardPool/Military-E.xml" />
 
 <Include File="pools/RewardPool/Nature-E.xml" />
 <Include File="pools/RewardPool/Nature-R.xml" />

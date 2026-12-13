@@ -93,6 +93,9 @@
     <Item>
       <ItemLink>1600001317</ItemLink>
     </Item>
+    <Item>
+      <ItemLink>1600001350</ItemLink>
+    </Item>
   </ModOp>
 
   <!-- RewardPool Legendary -->
@@ -109,3 +112,4 @@
   </ModOp>
 
 </ModOps>
+
