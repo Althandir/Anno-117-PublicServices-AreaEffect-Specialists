@@ -126,6 +126,12 @@
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Health>
+              <FireSafety>
+                <AmountOrPercent>
+                  <Value>0.5</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </FireSafety>            
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>

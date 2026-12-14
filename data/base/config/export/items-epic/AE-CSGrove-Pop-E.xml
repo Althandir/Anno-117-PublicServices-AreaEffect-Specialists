@@ -127,13 +127,13 @@
               </Population>
               <Belief>
                 <AmountOrPercent>
-                  <Value>0.3</Value>
+                  <Value>1</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Belief>
               <Health>
                 <AmountOrPercent>
-                  <Value>0.3</Value>
+                  <Value>0.5</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Health>

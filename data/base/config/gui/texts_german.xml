@@ -424,7 +424,7 @@
     </Text>
     <!-- Boosted Description -->
     <Text>
-      <Text>Einsamkeit&#xD;(Less than 1000 Population on Island)</Text>
+      <Text>Einsamkeit&#xD;(Weniger als 1000 Bewohner auf Insel UND maximal 1 Tempel auf Insel)</Text>
       <LineId>1600001267</LineId>
     </Text>
 

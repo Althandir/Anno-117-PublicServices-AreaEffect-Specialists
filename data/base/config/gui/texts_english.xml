@@ -450,7 +450,7 @@
     </Text>
     <!-- Boosted Description -->
     <Text>
-      <Text>Solitude&#xD;(Less than 1000 Population on Island)</Text>
+      <Text>Solitude&#xD;(Less than 1000 Population on Island AND only 1 Temple on Island)</Text>
       <LineId>1600001267</LineId>
     </Text>
 
