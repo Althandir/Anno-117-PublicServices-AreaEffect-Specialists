@@ -167,7 +167,7 @@
           </Buff>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value>15</Value>
+              <Value>10</Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
@@ -340,7 +340,7 @@
           </Buff>
           <FactoryUpgrade>
             <ProductivityUpgrade>
-              <Value>25</Value>
+              <Value>20</Value>
               <Percental>1</Percental>
             </ProductivityUpgrade>
           </FactoryUpgrade>
