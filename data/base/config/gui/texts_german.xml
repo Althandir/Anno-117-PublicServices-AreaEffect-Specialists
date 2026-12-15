@@ -455,36 +455,36 @@
     <!-- Specialist AE-TempleIsis-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-TempleIsis-E</Text>
+      <Text>Priesterin der Isis</Text>
       <LineId>1600001309</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Her lessons are definitely the opposite of igniting. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Hält den Glauben an Isis aufrecht. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001310</LineId>
     </Text>
 
     <!-- Specialist AE-TempleSobek-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-TempleSobek-E</Text>
+      <Text>Priesterin des Sobek</Text>
       <LineId>1600001317</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Her lessons are definitely the opposite of igniting. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Hält den Glauben an Sobek aufrecht. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001318</LineId>
     </Text>
 
     <!-- Specialist AE-TempleThoth-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-TempleThoth-E</Text>
+      <Text>Priesterin des Thoth</Text>
       <LineId>1600001313</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Her lessons are definitely the opposite of igniting. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Hält den Glauben an Thoth aufrecht. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001314</LineId>
     </Text>
 

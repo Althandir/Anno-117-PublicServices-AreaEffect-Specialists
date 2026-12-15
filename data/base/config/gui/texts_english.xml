@@ -481,36 +481,36 @@
     <!-- Specialist AE-TempleIsis-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-TempleIsis-E</Text>
+      <Text>Priestress of Isis</Text>
       <LineId>1600001309</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Her lessons are definitely the opposite of igniting. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Holds up the faith of Isis for the common folk. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001310</LineId>
     </Text>
 
     <!-- Specialist AE-TempleSobek-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-TempleSobek-E</Text>
+      <Text>Priestress of Sobek</Text>
       <LineId>1600001317</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Her lessons are definitely the opposite of igniting. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Holds up the faith of Sobek for the common folk. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001318</LineId>
     </Text>
 
     <!-- Specialist AE-TempleThoth-E -->
     <!-- Title -->
     <Text>
-      <Text>[Placeholder] AE-TempleThoth-E</Text>
+      <Text>Priestress of Thoth</Text>
       <LineId>1600001313</LineId>
     </Text>
     <!-- Description -->
     <Text>
-      <Text>Her lessons are definitely the opposite of igniting. &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <Text>Holds up the faith of Thoth for the common folk. &#xD;(Altdolphin-PublicServices-Pack)</Text>
       <LineId>1600001314</LineId>
     </Text>
 
