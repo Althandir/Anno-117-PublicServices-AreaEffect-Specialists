@@ -1,12 +1,12 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Finance Common -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Finance Common -->
+  <Group>
     <ModOp Type="add" GUID="121860" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000021</ItemLink>
-    </Item> 
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

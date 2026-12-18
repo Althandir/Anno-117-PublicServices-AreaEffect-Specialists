@@ -1,12 +1,12 @@
 <ModOps>
-<!-- Add to RewardPools -->
-<!-- RewardList Research Rare -->
-<Group>
+  <!-- Add to RewardPools -->
+  <!-- RewardList Research Rare -->
+  <Group>
     <ModOp Type="add" GUID="121871" Path="/Values/RewardPool/ItemsPool">
-    <Item>
+      <Item>
         <ItemLink>1600000178</ItemLink>
-    </Item> 
+      </Item>
     </ModOp>
-</Group>
+  </Group>
 
 </ModOps>

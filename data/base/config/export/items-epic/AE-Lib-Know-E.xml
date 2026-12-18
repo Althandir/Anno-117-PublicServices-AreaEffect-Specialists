@@ -29,7 +29,7 @@
           <Item>
             <Niche>Research</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>83354</BarkPool> <!-- <GUID>83354</GUID> -->
+            <BarkPool>83354</BarkPool> 
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
@@ -123,7 +123,7 @@
               </Prestige>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>3</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>

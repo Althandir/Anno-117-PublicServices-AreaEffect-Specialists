@@ -34,7 +34,7 @@
     </Item>
     <Item>
       <ItemLink>1600000017</ItemLink>
-    </Item>    
+    </Item>
     <Item>
       <ItemLink>1600000064</ItemLink>
     </Item>
@@ -72,6 +72,30 @@
     <Item>
       <ItemLink>1600000230</ItemLink>
     </Item>
+    <Item>
+      <ItemLink>1600001253</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001249</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001257</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001261</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001309</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001313</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001317</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001350</ItemLink>
+    </Item>
   </ModOp>
 
   <!-- RewardPool Legendary -->
@@ -79,8 +103,13 @@
     <Item>
       <ItemLink>1600000148</ItemLink>
     </Item>
+    <Item>
+      <ItemLink>1600001239</ItemLink>
+    </Item>
+    <Item>
+      <ItemLink>1600001265</ItemLink>
+    </Item>
   </ModOp>
 
 </ModOps>
-
 

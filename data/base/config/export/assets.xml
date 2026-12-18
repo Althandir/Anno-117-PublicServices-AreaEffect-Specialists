@@ -19,7 +19,7 @@
     <Include File="items-rare/AE-Bath-Master-R.xml" />
     <Include File="items-rare/AE-CSGrove-Ritual-R.xml" />
     <Include File="items-rare/AE-Gamble-R.xml"/>
-    <Include File="items-rare/AE-Gramma-R.xml"/>    
+    <Include File="items-rare/AE-Gramma-Know-R.xml"/>    
     <Include File="items-rare/AE-Lib-Pop-R.xml" />
     <Include File="items-rare/AE-Theater-Joker-R.xml"/>
     <Include File="items-rare/AE-PSReligionT2-R.xml" />
@@ -30,25 +30,41 @@
     <Include File="items-epic/AE-CSGrove-Pop-E.xml" />
     <Include File="items-epic/AE-CBarrow-Raider-E.xml" />
     
+    <Include File="items-epic/AE-Apo-E.xml" />
+    <Include File="items-epic/AE-Firepit-E.xml" />
+    <Include File="items-epic/AE-Market-Exo-E.xml" />
+    <Include File="items-epic/AE-Bath-Sauna-E.xml" />
+    <Include File="items-epic/AE-Drinking-E.xml" />
+
     <Include File="items-epic/AE-CTHall-Story-E.xml" />
-    <Include File="items-epic/AE-WonderT3-Counter-E.xml" />
+
     <Include File="items-epic/AE-Gamble-Legal-E.xml" />
     <Include File="items-epic/AE-Gramma-Prod-E.xml" />
+    <Include File="items-epic/AE-Gramma-Fire-E.xml" />
     <Include File="items-epic/AE-Lib-Know-E.xml" />
-    <Include File="items-epic/AE-TempleMars-E.xml" />
+
     <Include File="items-epic/AE-TempleCeres-E.xml" />
     <Include File="items-epic/AE-TempleCernunnos-E.xml" />
     <Include File="items-epic/AE-TempleEpona-E.xml" />
+    <Include File="items-epic/AE-TempleMars-E.xml" />
     <Include File="items-epic/AE-TempleMercury-E.xml" />
     <Include File="items-epic/AE-TempleMinerva-E.xml" />  
     <Include File="items-epic/AE-TempleNeptune-E.xml" />
+    <Include File="items-epic/AE-TempleSobek-E.xml" />  
+    <Include File="items-epic/AE-TempleThoth-E.xml" />
+    <Include File="items-epic/AE-TempleIsis-E.xml" />
+
     <Include File="items-epic/AE-Theater-Hag-E.xml" />
+
+    <Include File="items-epic/AE-WonderT3-Counter-E.xml" />
 </Group>
 
 <!-- Legendary Specialists -->
 <Group>
     <Include File="items-legendary/AE-Theater-Happy-L.xml" />
     <Include File="items-legendary/AE-Forum-Prod-L.xml"/>
+    <Include File="items-legendary/AE-Observ-Prod-L.xml"/>
+    <Include File="items-legendary/Temple-Guard-L.xml"/>
 </Group>
 
 <!-- Add to Pools -->
@@ -68,11 +84,14 @@
 <Include File="pools/RewardPool/Finance-E.xml" />
 <Include File="pools/RewardPool/Finance-R.xml" />
 
+<Include File="pools/RewardPool/Military-E.xml" />
+
 <Include File="pools/RewardPool/Nature-E.xml" />
 <Include File="pools/RewardPool/Nature-R.xml" />
 
 <Include File="pools/RewardPool/Religion-C.xml" />
 <Include File="pools/RewardPool/Religion-E.xml" />
+<Include File="pools/RewardPool/Religion-L.xml" />
 <Include File="pools/RewardPool/Religion-R.xml" />
 
 <Include File="pools/RewardPool/Research-E.xml" />
