@@ -514,5 +514,16 @@
       <LineId>1600001314</LineId>
     </Text>
 
+    <!-- Specialist AE-Lib-Nightreader-E -->
+    <!-- Title -->
+    <Text>
+      <Text>Juliana Curiosus, Non-Squared Nightowl</Text>
+      <LineId>1600001436</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Everyone tells me I am getting squared eyes from reading in the dark." &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001437</LineId>
+    </Text>
   </ModOp>
 </ModOps>

@@ -42,6 +42,7 @@
     <Include File="items-epic/AE-Gramma-Prod-E.xml" />
     <Include File="items-epic/AE-Gramma-Fire-E.xml" />
     <Include File="items-epic/AE-Lib-Know-E.xml" />
+    <Include File="items-epic/AE-Lib-Nightreader-E.xml" />
 
     <Include File="items-epic/AE-TempleCeres-E.xml" />
     <Include File="items-epic/AE-TempleCernunnos-E.xml" />
