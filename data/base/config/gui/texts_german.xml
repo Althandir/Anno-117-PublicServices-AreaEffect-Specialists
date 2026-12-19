@@ -488,5 +488,16 @@
       <LineId>1600001314</LineId>
     </Text>
 
+    <!-- Specialist AE-Lib-Nightreader-E -->
+    <!-- Title -->
+    <Text>
+      <Text>[Placeholder], Nicht-Quadratische Nachteule</Text>
+      <LineId>1600001436</LineId>
+    </Text>
+    <!-- Description -->
+    <Text>
+      <Text>"Jeder erzählt mir, ich bekäme quadratische Augen vom Lesem im Dunkeln." &#xD;(Altdolphin-PublicServices-Pack)</Text>
+      <LineId>1600001437</LineId>
+    </Text>
   </ModOp>
 </ModOps>
