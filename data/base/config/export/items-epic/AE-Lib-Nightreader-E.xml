@@ -115,6 +115,12 @@
           <HealthUpgrade/>
           <BuildingUpgrade>
             <AdditionalAttributes>
+              <Knowledge>                
+                <AmountOrPercent>
+                  <Value>1</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Knowledge>
               <Prestige>
                 <AmountOrPercent>
                   <Value>2</Value>
@@ -123,7 +129,7 @@
               </Prestige>
               <FireSafety>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>1</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </FireSafety>
