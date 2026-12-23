@@ -29,7 +29,7 @@
           <Item>
             <Niche>Military</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>83354</BarkPool> 
+            <BarkPool>83354</BarkPool>
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
@@ -115,24 +115,30 @@
           <HealthUpgrade/>
           <BuildingUpgrade>
             <AdditionalAttributes>
-              <Knowledge>                
+              <Belief>
+                <AmountOrPercent>
+                  <Value>2</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Belief>
+              <Knowledge>
                 <AmountOrPercent>
                   <Value>1</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
-              <Prestige>
-                <AmountOrPercent>
-                  <Value>2</Value>
-                  <Percental>0</Percental>
-                </AmountOrPercent>
-              </Prestige>
               <FireSafety>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>0.8</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </FireSafety>
+              <Health>
+                <AmountOrPercent>
+                  <Value>-0.8</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Health>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>
@@ -144,3 +150,4 @@
   </Group>
 
 </ModOps>
+
