@@ -116,13 +116,13 @@
             <AdditionalAttributes>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>2.4</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
               <Money>
                 <AmountOrPercent>
-                  <Value>2</Value>
+                  <Value>1.6</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Money>
