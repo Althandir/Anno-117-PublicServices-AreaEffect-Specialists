@@ -29,7 +29,7 @@
           <Item>
             <Niche>Religion</Niche>
             <TradePrice><ModValue Insert="$TradePrice_Epic"/></TradePrice>
-            <BarkPool>83331</BarkPool> 
+            <BarkPool>83331</BarkPool>
             <Rarity>Epic</Rarity>
           </Item>
           <Locked>
@@ -122,10 +122,16 @@
               </Belief>
               <Happiness>
                 <AmountOrPercent>
-                  <Value>0.5</Value>
+                  <Value>0.6</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Happiness>
+              <Prestige>
+                <AmountOrPercent>
+                  <Value>1.2</Value>
+                  <Percental>0</Percental>
+                </AmountOrPercent>
+              </Prestige>
             </AdditionalAttributes>
           </BuildingUpgrade>
           <Buff>
@@ -137,3 +143,4 @@
   </Group>
 
 </ModOps>
+
