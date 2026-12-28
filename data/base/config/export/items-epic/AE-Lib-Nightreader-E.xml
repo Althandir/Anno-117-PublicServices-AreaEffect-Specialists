@@ -123,7 +123,7 @@
               </Belief>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>1.2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
@@ -135,7 +135,7 @@
               </FireSafety>
               <Health>
                 <AmountOrPercent>
-                  <Value>-0.8</Value>
+                  <Value>-1.2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Health>

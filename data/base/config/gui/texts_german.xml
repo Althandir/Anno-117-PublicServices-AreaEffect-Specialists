@@ -136,7 +136,7 @@
     <!-- Title -->
     <Text>
       <Text>Druidenältester des Cernunnos</Text>
-      <LineId>1600000076</LineId> <!-- <GUID>1600000076</GUID> -->
+      <LineId>1600000076</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -148,7 +148,7 @@
     <!-- Title -->
     <Text>
       <Text>Druidenältester der Epona</Text>
-      <LineId>1600000080</LineId> <!-- <GUID>1600000080</GUID> -->
+      <LineId>1600000080</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -160,7 +160,7 @@
     <!-- Title -->
     <Text>
       <Text>Priesterin des Merkur</Text>
-      <LineId>1600000084</LineId> <!-- <GUID>1600000084</GUID> -->
+      <LineId>1600000084</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -172,7 +172,7 @@
     <!-- Title -->
     <Text>
       <Text>Priesterin der Minerva</Text>
-      <LineId>1600000088</LineId> <!-- <GUID>1600000088</GUID> -->
+      <LineId>1600000088</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -184,7 +184,7 @@
     <!-- Title -->
     <Text>
       <Text>Priesterin des Neptun</Text>
-      <LineId>1600000092</LineId> <!-- <GUID>1600000092</GUID> -->
+      <LineId>1600000092</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -196,7 +196,7 @@
     <!-- Title -->
     <Text>
       <Text>Ethelia, Hexendarstellerin</Text>
-      <LineId>1600000096</LineId> <!-- <GUID>1600000096</GUID> -->
+      <LineId>1600000096</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -208,7 +208,7 @@
     <!-- Title -->
     <Text>
       <Text>Marcia Favor, die Geliebte Publikumsfavoritin</Text>
-      <LineId>1600000148</LineId> <!-- <GUID>1600000148</GUID> -->
+      <LineId>1600000148</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -225,7 +225,7 @@
     <!-- Title -->
     <Text>
       <Text>Wütender Bademeister</Text>
-      <LineId>1600000162</LineId> <!-- <GUID>1600000162</GUID> -->
+      <LineId>1600000162</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -237,7 +237,7 @@
     <!-- Title -->
     <Text>
       <Text>Heidnische Ritualistin</Text>
-      <LineId>1600000166</LineId> <!-- <GUID>1600000166</GUID> -->
+      <LineId>1600000166</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -249,7 +249,7 @@
     <!-- Title -->
     <Text>
       <Text>Spielschuldeneintreiber</Text>
-      <LineId>1600000174</LineId> <!-- <GUID>1600000174</GUID> -->
+      <LineId>1600000174</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -261,7 +261,7 @@
     <!-- Title -->
     <Text>
       <Text>Motivierter Lehrer</Text>
-      <LineId>1600000178</LineId> <!-- <GUID>1600000178</GUID> -->
+      <LineId>1600000178</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -273,7 +273,7 @@
     <!-- Title -->
     <Text>
       <Text>Schelmischer Schauspieler</Text>
-      <LineId>1600000186</LineId> <!-- <GUID>1600000186</GUID> -->
+      <LineId>1600000186</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -285,7 +285,7 @@
     <!-- Title -->
     <Text>
       <Text>Cornelia Regula Rectrix, Strenge Ökonomin</Text>
-      <LineId>1600000216</LineId> <!-- <GUID>1600000216</GUID> -->
+      <LineId>1600000216</LineId>
     </Text>
     <!-- Description -->
     <Text>
@@ -302,7 +302,7 @@
     <!-- Title -->
     <Text>
       <Text>Aurelia Ordinata, Abgesante des Zensus</Text>
-      <LineId>1600000220</LineId> <!-- <GUID>1600000220</GUID> -->
+      <LineId>1600000220</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -314,7 +314,7 @@
     <!-- Title -->
     <Text>
       <Text>Fabia Novella, Experimentelle Handwerkerin</Text>
-      <LineId>1600000230</LineId> <!-- <GUID>1600000230</GUID> -->
+      <LineId>1600000230</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -326,7 +326,7 @@
     <!-- Title -->
     <Text>
       <Text>Quintus Merula, Plünderer des Hains</Text>
-      <LineId>1600000244</LineId> <!-- <GUID>1600000244</GUID> -->
+      <LineId>1600000244</LineId> 
     </Text>
     <!-- Description -->
     <Text>
@@ -338,7 +338,7 @@
     <!-- Title -->
     <Text>
       <Text>Nemetona Damona, Druidin der Fruchtbarkeit</Text>
-      <LineId>1600000234</LineId> <!-- <GUID>1600000234</GUID> -->
+      <LineId>1600000234</LineId> 
     </Text>
     <!-- Description -->
     <Text>
