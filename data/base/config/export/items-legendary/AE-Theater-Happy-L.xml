@@ -169,7 +169,7 @@
               </Happiness>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>0.8</Value>
+                  <Value>1.6</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
@@ -261,13 +261,13 @@
               </Happiness>
               <Prestige>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>2</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Prestige>
               <Knowledge>
                 <AmountOrPercent>
-                  <Value>1</Value>
+                  <Value>1.6</Value>
                   <Percental>0</Percental>
                 </AmountOrPercent>
               </Knowledge>
